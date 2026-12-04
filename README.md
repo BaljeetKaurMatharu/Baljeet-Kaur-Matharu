@@ -1,4 +1,4 @@
-Hi, I’m [Baljeet Kaur] 👋
+Hi, I’m Baljeet Kaur 
 
 BTech Student | Aspiring Technologist | Innovation Enthusiast
 
